@@ -35,7 +35,7 @@ This project uses transaction data to answer important business questions and su
 ## Project Structure
 
 ```text
-project_01_retail_churn/
+project_retail_churn/
 │
 ├── data/
 │   ├── raw/
@@ -50,3 +50,193 @@ project_01_retail_churn/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
+
+## Project Workflow
+
+1. Define the business problem
+2. Select and understand the dataset
+3. Create a data dictionary
+4. Clean the raw dataset using Python
+5. Save the cleaned dataset
+6. Perform SQL analysis
+7. Conduct exploratory data analysis
+8. Segment customers using RFM analysis
+9. Define customer churn
+10. Build a churn prediction model
+11. Prepare dashboard-ready datasets
+12. Build a Power BI dashboard
+13. Write business recommendations
+14. Prepare final case study and interview answers
+
+## Current Status
+
+- Project setup completed
+- Dataset selected
+- Dataset understanding completed
+- Data dictionary completed
+- Data cleaning completed
+- Cleaned dataset saved in `data/processed/cleaned_online_retail.csv`
+
+Next step: SQL analysis
+
+## Completed Files So Far
+
+- `reports/business_problem.md`
+- `reports/data_dictionary.md`
+- `reports/data_cleaning_report.md`
+- `notebooks/00_dataset_understanding.ipynb`
+- `notebooks/01_data_cleaning.ipynb`
+- `src/data_cleaning.py`
+- `data/processed/cleaned_online_retail.csv`
+
+## Key Cleaning Steps Completed
+
+- Standardised column names using lowercase snake_case format
+- Removed rows with missing CustomerID
+- Converted CustomerID into a clean text format
+- Converted invoice numbers and stock codes into text format
+- Removed duplicate rows
+- Created a cancellation flag for invoices starting with `C`
+- Removed cancelled invoices
+- Removed rows with zero or negative quantity
+- Removed rows with zero or negative unit price
+- Filled missing product descriptions where required
+- Converted invoice date to datetime format
+- Created revenue column using `quantity × unit_price`
+- Created date features such as year, month, day, day name, hour, and year-month
+- Saved the cleaned dataset as a CSV file
+
+## Dataset
+
+This project uses the Online Retail dataset from the UCI Machine Learning Repository.
+
+The dataset contains transaction-level records for a UK-based online retail business. Each row represents one product line within an invoice.
+
+Main columns include:
+
+- Invoice number
+- Product code
+- Product description
+- Quantity
+- Invoice date
+- Unit price
+- Customer ID
+- Country
+
+## Cleaned Dataset
+
+The cleaned dataset is stored here:
+
+```text
+data/processed/cleaned_online_retail.csv
+```
+
+This cleaned dataset will be used for:
+
+- SQL analysis
+- Exploratory data analysis
+- Customer segmentation
+- Churn prediction
+- Dashboard creation
+
+## Data Cleaning Summary
+
+The raw dataset contained missing customer IDs, duplicate rows, cancelled invoices, negative quantities, and invalid prices.
+
+The cleaning process focused on keeping valid completed customer purchases only. Rows without CustomerID were removed because this project focuses on customer-level analysis, segmentation, and churn prediction.
+
+Cancelled invoices and invalid transactions were removed to avoid distorting revenue and customer behaviour analysis.
+
+## Next Stage: SQL Analysis
+
+The next stage of the project is SQL analysis.
+
+In this stage, the cleaned dataset will be loaded into a SQL database and analysed using business-focused SQL queries.
+
+The SQL analysis will answer questions such as:
+
+- What is the total revenue?
+- What is the monthly revenue trend?
+- Which customers generate the most revenue?
+- Which products generate the highest revenue?
+- Which countries contribute most to sales?
+- Which customers purchase most frequently?
+- What is the average order value?
+- How can customers be ranked by spending?
+
+## Expected Final Outputs
+
+By the end of this project, the final outputs will include:
+
+- Cleaned dataset
+- Data dictionary
+- SQL analysis queries
+- Exploratory data analysis notebook
+- Customer segmentation analysis
+- Churn prediction model
+- Dashboard-ready datasets
+- Power BI dashboard
+- Final business recommendations
+- Portfolio case study
+- Resume bullet points
+- Interview answer bank
+
+## Skills Demonstrated
+
+This project demonstrates the following skills:
+
+- Business problem understanding
+- Data cleaning
+- Data validation
+- Python programming
+- pandas data manipulation
+- Feature engineering
+- SQL analysis
+- Exploratory data analysis
+- Customer segmentation
+- Machine learning preparation
+- Dashboard planning
+- Business communication
+- GitHub project documentation
+
+## How to Run the Data Cleaning Script
+
+From the project root folder, run:
+
+```bash
+python src/data_cleaning.py
+```
+
+The script reads the raw Excel file from:
+
+```text
+data/raw/online_retail.xlsx
+```
+
+and saves the cleaned CSV file to:
+
+```text
+data/processed/cleaned_online_retail.csv
+```
+
+## Project Status
+
+This project is currently in progress.
+
+Completed stages:
+
+- Project setup
+- Business problem definition
+- Dataset understanding
+- Data dictionary
+- Data cleaning
+
+Upcoming stages:
+
+- SQL analysis
+- Exploratory data analysis
+- Customer segmentation
+- Churn prediction
+- Dashboard creation
+- Final case study
