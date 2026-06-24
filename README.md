@@ -76,9 +76,10 @@ project_retail_churn/
 - Dataset understanding completed
 - Data dictionary completed
 - Data cleaning completed
-- Cleaned dataset saved in `data/processed/cleaned_online_retail.csv`
+- SQL analysis completed
+- SQL output files saved in `data/processed/`
 
-Next step: SQL analysis
+Next step: Exploratory Data Analysis
 
 ## Completed Files So Far
 
@@ -234,7 +235,6 @@ Completed stages:
 
 Upcoming stages:
 
-- SQL analysis
 - Exploratory data analysis
 - Customer segmentation
 - Churn prediction
