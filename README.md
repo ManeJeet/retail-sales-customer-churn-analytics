@@ -77,19 +77,22 @@ project_retail_churn/
 - Data dictionary completed
 - Data cleaning completed
 - SQL analysis completed
-- SQL output files saved in `data/processed/`
+- Exploratory data analysis completed
+- EDA charts saved in `images/`
+- EDA summary files saved in `data/processed/`
 
-Next step: Exploratory Data Analysis
+Next step: Customer segmentation using RFM analysis
 
 ## Completed Files So Far
 
-- `reports/business_problem.md`
-- `reports/data_dictionary.md`
-- `reports/data_cleaning_report.md`
-- `notebooks/00_dataset_understanding.ipynb`
-- `notebooks/01_data_cleaning.ipynb`
-- `src/data_cleaning.py`
-- `data/processed/cleaned_online_retail.csv`
+- `notebooks/03_exploratory_data_analysis.ipynb`
+- `reports/eda_findings.md`
+- `images/monthly_revenue_trend.png`
+- `images/top_10_products_revenue.png`
+- `images/top_10_countries_revenue.png`
+- `images/revenue_by_day.png`
+- `images/revenue_by_hour.png`
+- `images/customer_revenue_distribution.png`
 
 ## Key Cleaning Steps Completed
 
@@ -233,9 +236,8 @@ Completed stages:
 - Data dictionary
 - Data cleaning
 
-Upcoming stages:
+## Upcoming stages:
 
-- Exploratory data analysis
 - Customer segmentation
 - Churn prediction
 - Dashboard creation
