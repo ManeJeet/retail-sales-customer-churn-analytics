@@ -1,0 +1,9 @@
+customer_segment,customer_count,avg_recency,avg_frequency,avg_monetary,total_revenue
+Champions,957,12.82,11.12,6051.87,5791640.74
+Potential Loyalists,423,51.1,4.86,2154.63,911409.97
+Loyal Customers,496,16.16,2.95,1077.68,534526.87
+Lost Customers,1065,217.9,1.1,486.69,518322.15
+At Risk,275,137.08,4.89,1569.6,431639.27
+High Value Customers,129,118.28,2.23,2266.7,292404.71
+Regular Customers,674,101.78,1.73,388.79,262045.44
+New Customers,319,18.52,1.24,455.23,145219.74

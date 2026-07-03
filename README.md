@@ -78,10 +78,10 @@ project_retail_churn/
 - Data cleaning completed
 - SQL analysis completed
 - Exploratory data analysis completed
-- EDA charts saved in `images/`
-- EDA summary files saved in `data/processed/`
+- Customer segmentation using RFM analysis completed
+- Customer segment files saved in `data/processed/`
 
-Next step: Customer segmentation using RFM analysis
+Next step: Churn definition and churn prediction modelling
 
 ## Completed Files So Far
 
@@ -93,6 +93,15 @@ Next step: Customer segmentation using RFM analysis
 - `images/revenue_by_day.png`
 - `images/revenue_by_hour.png`
 - `images/customer_revenue_distribution.png`
+- `notebooks/04_customer_segmentation_rfm.ipynb`
+- `reports/customer_segmentation_report.md`
+- `data/processed/rfm_table.csv`
+- `data/processed/customer_segments.csv`
+- `data/processed/retail_data_with_customer_segments.csv`
+- `data/processed/rfm_segment_summary.csv`
+- `images/rfm_customer_count_by_segment.png`
+- `images/rfm_revenue_by_segment.png`
+- `images/rfm_segment_distribution.png`
 
 ## Key Cleaning Steps Completed
 
@@ -238,7 +247,6 @@ Completed stages:
 
 ## Upcoming stages:
 
-- Customer segmentation
 - Churn prediction
 - Dashboard creation
 - Final case study
